@@ -56,10 +56,5 @@ Neutronic Spectrometor:
  
 <li>[Masters Delight] Console: Golden Potato.</li>
 
-<li>Golden Potato:</li>
-(8 Golden Nuggets Surrounding A Potato)
-
-<li>Twinkie:</li>
-(Note: Twinkie texture has been updated since the capturing of this photo)
 </ul>
 All the other interiors are unlockable via commands
