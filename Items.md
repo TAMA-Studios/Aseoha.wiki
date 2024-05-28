@@ -1,10 +1,11 @@
 <ul>
 <li>Golden Potato:</li>
-![goldenpotatorecipe](https://github.com/WallaceHesselmeister/Aseoha/assets/149610046/628e11a0-efcc-44a7-aff3-7a6ca18567ca)
+![goldenpotatorecipe](https://github.com/WallaceHesselmeister/Aseoha/assets/149610046/9d26279e-a9a4-45e7-bc34-3c41c964cdd9)
+
 (8 Golden Nuggets Surrounding A Potato)
 
 <li>Twinkie:</li>
-![twinkierecipe](https://github.com/WallaceHesselmeister/Aseoha/assets/149610046/23eca2e8-16aa-494b-a8a0-a1fd5045dd23)
+![twinkierecipe](https://github.com/WallaceHesselmeister/Aseoha/assets/149610046/f79dcf66-fc25-45c0-ae74-eaa4ebf2b12c)
 
 
 (Note: Twinkie texture has been updated since the capturing of this photo)
