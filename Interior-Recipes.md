@@ -1,5 +1,7 @@
 Neutronic Spectrometor:
 <ul>
+<li>Coral Exterior: Lapis Lazuli</li>
+
 <li>4th Secondary Interior: Cookie</li>
 
 <li>Edwardian Interior: Alembic</li>
